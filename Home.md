@@ -4,7 +4,7 @@
 * Byeongjun Kang
 
 ## Contents
-* [project](https://github.com/ji24601/ascii_clock/wiki/Project)
+* [project](https://github.com/ji24601/ascii_clock_/wiki/Project)
 
   * [Application](https://github.com/ji24601/ascii_clock/wiki/Application) 
 
